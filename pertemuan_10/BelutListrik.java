@@ -7,6 +7,6 @@ public class BelutListrik extends hewan {
 
     @Override
     public void kemampuanKhusus() {
-        System.out.println(nama + " dapat menghasilkan sengatan listrik.");
+        System.out.println(nama + " dapat menghasilkan sengatan Listrik.");
     }
 }
